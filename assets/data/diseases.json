@@ -1,0 +1,378 @@
+[
+  {
+    "disease": "Hypertension",
+    "classes": [
+      {
+        "class_name": "Diuretics",
+        "subclasses": [
+          {
+            "subclass_name": "Thiazide Diuretics",
+            "drugs": ["Hydrochlorothiazide", "Chlorthalidone"]
+          },
+          {
+            "subclass_name": "Loop Diuretics",
+            "drugs": ["Furosemide", "Torsemide"]
+          }
+        ]
+      },
+      {
+        "class_name": "ACE Inhibitors",
+        "drugs": ["Enalapril", "Lisinopril", "Ramipril"]
+      },
+      {
+        "class_name": "ARBs",
+        "drugs": ["Losartan", "Telmisartan", "Olmesartan"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Diabetes Mellitus",
+    "classes": [
+      {
+        "class_name": "Biguanides",
+        "drugs": ["Metformin"]
+      },
+      {
+        "class_name": "Sulfonylureas",
+        "drugs": ["Glimepiride", "Gliclazide"]
+      },
+      {
+        "class_name": "Insulins",
+        "drugs": ["Insulin Lispro", "Insulin Glargine"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Asthma",
+    "classes": [
+      {
+        "class_name": "Beta-2 Agonists",
+        "drugs": ["Salbutamol", "Formoterol"]
+      },
+      {
+        "class_name": "Corticosteroids",
+        "drugs": ["Budesonide", "Fluticasone"]
+      }
+    ]
+  },
+
+  {
+    "disease": "COPD",
+    "classes": [
+      {
+        "class_name": "Bronchodilators",
+        "subclasses": [
+          {
+            "subclass_name": "LABA",
+            "drugs": ["Salmeterol", "Formoterol"]
+          },
+          {
+            "subclass_name": "LAMA",
+            "drugs": ["Tiotropium", "Aclidinium"]
+          }
+        ]
+      },
+      {
+        "class_name": "Inhaled Corticosteroids",
+        "drugs": ["Budesonide", "Fluticasone"]
+      }
+    ]
+  },
+
+  {
+    "disease": "GERD",
+    "classes": [
+      {
+        "class_name": "Proton Pump Inhibitors",
+        "drugs": ["Omeprazole", "Pantoprazole"]
+      },
+      {
+        "class_name": "H2 Receptor Blockers",
+        "drugs": ["Famotidine", "Ranitidine"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Heart Failure",
+    "classes": [
+      {
+        "class_name": "ACE Inhibitors",
+        "drugs": ["Enalapril", "Ramipril"]
+      },
+      {
+        "class_name": "Beta Blockers",
+        "drugs": ["Carvedilol", "Metoprolol"]
+      },
+      {
+        "class_name": "Diuretics",
+        "drugs": ["Furosemide", "Spironolactone"]
+      }
+    ]
+  },
+
+  {
+    "disease": "CKD",
+    "classes": [
+      {
+        "class_name": "ACE Inhibitors",
+        "drugs": ["Lisinopril", "Ramipril"]
+      },
+      {
+        "class_name": "Erythropoiesis Stimulating Agents",
+        "drugs": ["Epoetin Alfa", "Darbepoetin Alfa"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Epilepsy",
+    "classes": [
+      {
+        "class_name": "Sodium Channel Blockers",
+        "drugs": ["Phenytoin", "Carbamazepine"]
+      },
+      {
+        "class_name": "Broad Spectrum Antiepileptics",
+        "drugs": ["Valproate", "Levetiracetam"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Migraine",
+    "classes": [
+      {
+        "class_name": "Triptans",
+        "drugs": ["Sumatriptan", "Rizatriptan"]
+      },
+      {
+        "class_name": "NSAIDs",
+        "drugs": ["Ibuprofen", "Naproxen"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Depression",
+    "classes": [
+      {
+        "class_name": "SSRIs",
+        "drugs": ["Fluoxetine", "Sertraline"]
+      },
+      {
+        "class_name": "SNRIs",
+        "drugs": ["Venlafaxine", "Duloxetine"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Anxiety Disorder",
+    "classes": [
+      {
+        "class_name": "Benzodiazepines",
+        "drugs": ["Alprazolam", "Clonazepam"]
+      },
+      {
+        "class_name": "SSRIs",
+        "drugs": ["Escitalopram", "Paroxetine"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Tuberculosis",
+    "classes": [
+      {
+        "class_name": "First Line Antitubercular Drugs",
+        "drugs": ["Isoniazid", "Rifampicin", "Pyrazinamide", "Ethambutol"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Pneumonia",
+    "classes": [
+      {
+        "class_name": "Macrolides",
+        "drugs": ["Azithromycin", "Clarithromycin"]
+      },
+      {
+        "class_name": "Beta Lactams",
+        "drugs": ["Amoxicillin", "Ceftriaxone"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Hypothyroidism",
+    "classes": [
+      {
+        "class_name": "Thyroid Hormones",
+        "drugs": ["Levothyroxine"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Hyperthyroidism",
+    "classes": [
+      {
+        "class_name": "Antithyroid Drugs",
+        "drugs": ["Methimazole", "Propylthiouracil"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Rheumatoid Arthritis",
+    "classes": [
+      {
+        "class_name": "DMARDs",
+        "drugs": ["Methotrexate", "Sulfasalazine"]
+      },
+      {
+        "class_name": "Biologics",
+        "drugs": ["Adalimumab", "Etanercept"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Osteoarthritis",
+    "classes": [
+      {
+        "class_name": "NSAIDs",
+        "drugs": ["Diclofenac", "Celecoxib"]
+      },
+      {
+        "class_name": "Analgesics",
+        "drugs": ["Paracetamol", "Tramadol"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Parkinson’s Disease",
+    "classes": [
+      {
+        "class_name": "Dopaminergic Drugs",
+        "drugs": ["Levodopa", "Carbidopa"]
+      },
+      {
+        "class_name": "Dopamine Agonists",
+        "drugs": ["Pramipexole", "Ropinirole"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Alzheimer’s Disease",
+    "classes": [
+      {
+        "class_name": "Cholinesterase Inhibitors",
+        "drugs": ["Donepezil", "Rivastigmine"]
+      },
+      {
+        "class_name": "NMDA Antagonists",
+        "drugs": ["Memantine"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Anemia",
+    "classes": [
+      {
+        "class_name": "Iron Preparations",
+        "drugs": ["Ferrous Sulfate", "Ferric Carboxymaltose"]
+      },
+      {
+        "class_name": "Vitamin Supplements",
+        "drugs": ["Folic Acid", "Vitamin B12"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Peptic Ulcer Disease",
+    "classes": [
+      {
+        "class_name": "Proton Pump Inhibitors",
+        "drugs": ["Pantoprazole", "Rabeprazole"]
+      },
+      {
+        "class_name": "Antibiotics for H. pylori",
+        "drugs": ["Clarithromycin", "Amoxicillin"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Hyperlipidemia",
+    "classes": [
+      {
+        "class_name": "Statins",
+        "drugs": ["Atorvastatin", "Rosuvastatin"]
+      },
+      {
+        "class_name": "Fibrates",
+        "drugs": ["Fenofibrate", "Gemfibrozil"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Schizophrenia",
+    "classes": [
+      {
+        "class_name": "Typical Antipsychotics",
+        "drugs": ["Haloperidol", "Chlorpromazine"]
+      },
+      {
+        "class_name": "Atypical Antipsychotics",
+        "drugs": ["Olanzapine", "Risperidone"]
+      }
+    ]
+  },
+
+  {
+    "disease": "Malaria",
+    "classes": [
+      {
+        "class_name": "Antimalarials",
+        "subclasses": [
+          {
+            "subclass_name": "Artemisinin Combination Therapy",
+            "drugs": ["Artemether", "Lumefantrine"]
+          },
+          {
+            "subclass_name": "4-Aminoquinolines",
+            "drugs": ["Chloroquine"]
+          }
+        ]
+      }
+    ]
+  },
+
+  {
+    "disease": "HIV/AIDS",
+    "classes": [
+      {
+        "class_name": "NRTIs",
+        "drugs": ["Tenofovir", "Lamivudine"]
+      },
+      {
+        "class_name": "NNRTIs",
+        "drugs": ["Efavirenz", "Nevirapine"]
+      },
+      {
+        "class_name": "Protease Inhibitors",
+        "drugs": ["Atazanavir", "Ritonavir"]
+      }
+    ]
+  }
+]
